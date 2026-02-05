@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Авторизация - MusHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth-style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="./" class="logo">
+      <img src="1325107.svg" alt="MusHub Logo">
+    </a> 
+    <p class="muss">MusHub</p>
+
+    <nav class="nav">
+      <a href="index.html"><span>🎵</span> Главное</a>
+      <a href="music.html"><span>❤️</span> Избранное</a>
+    </nav>
+  </header>
+
+  <div class="auth-modal">
+    <div class="modal-header">
+      <button class="close-btn" onclick="window.location.href='index.html'">&times;</button>
+      <div class="profile-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </div>
+      <div class="logo">
+        <img src="1325107.svg" alt="MusHub logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>MusHub</h1>
+          <p>Самые лучшие песни</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="auth-options">
+      <button class="auth-btn phone-btn">
+        Войти по номеру телефона
+      </button>
+      
+      <button class="auth-btn vk-btn">
+        <svg class="service-icon vk-icon" viewBox="0 0 24 24">
+          <path fill="#0077FF" d="M16.792 12.378c.06-.756-.372-1.194-.978-1.194-.312 0-.558.108-.81.306-.252.198-.456.48-.612.822-.156.342-.276.66-.354.944-.078.284-.114.518-.108.702.006.184.066.306.18.366.114.06.276.066.486.018.21-.048.456-.15.738-.306.282-.156.558-.366.828-.63.27-.264.492-.558.666-.882.174-.324.264-.666.27-.99zm-3.794 1.788c-.042-.24-.108-.486-.198-.738-.09-.252-.21-.486-.36-.702-.15-.216-.33-.396-.54-.54-.21-.144-.45-.216-.69-.216-.3 0-.54.108-.72.324-.18.216-.27.522-.27.918 0 .426.126.804.378 1.134.252.33.594.582 1.026.756.432.174.914.261 1.446.261.532 0 1.014-.087 1.446-.261.432-.174.774-.426 1.026-.756.252-.33.378-.708.378-1.134 0-.288-.048-.552-.144-.792-.096-.24-.24-.456-.432-.648-.192-.192-.432-.348-.72-.468-.288-.12-.618-.18-.99-.18-.372 0-.702.06-.99.18-.288.12-.528.276-.72.468-.192.192-.336.408-.432.648-.096.24-.144.504-.144.792 0 .276.042.528.126.756.084.228.21.432.378.612.168.18.378.33.63.45.252.12.54.18.864.18.324 0 .612-.06.864-.18.252-.12.462-.27.63-.45.168-.18.294-.384.378-.612.084-.228.126-.48.126-.756z"/>
+        </svg>
+        Войти по VK ID
+      </button>
+      
+      <button class="auth-btn yandex-btn">
+        <svg class="service-icon yandex-icon" viewBox="0 0 24 24">
+          <path fill="#FF0000" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        Войти через Яндекс
+      </button>
+    </div>
+  </div>
+
+  <footer>
+    <p>©Novikov Max & Danila Kuhalsky</p>
+  </footer>
+</body>
+</html>

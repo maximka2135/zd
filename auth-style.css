@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: white;
+  background: url('https://img.freepik.com/premium-photo/purple-pink-background-with-pink-purple-background_954894-202217.jpg?semt=ais_items_boosted&w=740') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  position: relative;
+  z-index: 2;
+  border-bottom: 1px solid white;
+}
+
+.logo {
+  height: 100px;
+}
+
+.logo img {
+  height: 100%;
+  width: auto;
+  color: white;
+}
+
+.nav {
+  display: flex;
+  gap: 1.8rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+
+.nav a:hover {
+  opacity: 0.8;
+}
+
+.nav a span {
+  font-size: 1.2rem;
+}
+
+.auth-modal {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.modal-header {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #555;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.profile-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  color: #555;
+  cursor: pointer;
+}
+
+.profile-icon:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.logo-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logo-text h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.logo-text p {
+  font-size: 14px;
+  color: #e53975;
+  font-weight: 500;
+}
+
+.auth-options {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.phone-btn {
+  background: white;
+  border: 1px solid #ddd;
+  color: #333;
+}
+
+.vk-btn {
+  background: #0077FF;
+  border: 1px solid #0077FF;
+  color: white;
+  font-weight: 600;
+}
+
+.vk-btn:hover {
+  background: #0066cc;
+  border-color: #0066cc;
+}
+
+.yandex-btn {
+  background: white;
+  border: 1px solid #FF0000;
+  color: #FF0000;
+  font-weight: 600;
+}
+
+.yandex-btn:hover {
+  background: #ffe6e6;
+}
+
+.service-icon {
+  width: 20px;
+  height: 20px;
+}
+
+footer {
+  background: #373737;
+  padding: 1rem 0;
+  text-align: center;
+  margin-top: auto;
+}
+
+footer p {
+  color: #5a5a5a;
+  margin: 0;
+}
+
+.muss {
+  font-size: 80px;
+  text-align: center;
+
+}
+
